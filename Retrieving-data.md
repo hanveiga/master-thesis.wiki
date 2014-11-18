@@ -23,7 +23,6 @@
 ##Scraping
 
 ###Twitter:
---
 
 ###Facebook:
 1. If profile is publicly accessible (i.e. can view profile without being logged), can get (a partial list of) facebook likes and name.
