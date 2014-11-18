@@ -1,7 +1,7 @@
 2014-11-18 11:13
-# Data:
+# Data
 
-## Apis:
+## Apis
 ### Twitter:   
 
 1. Can download up to 3200 most recent tweets, access followers / friends. Tweepy is the python support for the API. 
@@ -20,7 +20,7 @@
 ###LinkedIn:
 1. If not a connection, can only get First, Last name and Headline. If user is a connection, can get their current position.
 
-##Scraping:
+##Scraping
 
 ###Twitter:
 --
@@ -31,7 +31,7 @@
 ###LinkedIn:
 1.If profile is publicly accessible in principle can get Name, headline and work experience that shows on the website.
 
-## Other observations:
+## Other observations
 
 1. Pictures from Fb, instagram and twitter have their metadate stripped.
 2. Entity resolution
