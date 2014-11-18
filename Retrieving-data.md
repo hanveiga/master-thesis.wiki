@@ -20,16 +20,21 @@
 ###LinkedIn:
 1. If not a connection, can only get First, Last name and Headline. If user is a connection, can get their current position.
 
-Scraping:
-  Twitter: --
+##Scraping:
 
-  Facebook: If profile is publicly accessible (i.e. can view profile without being logged), can get (a partial list of) facebook likes and name.
+###Twitter:
+--
 
-  LinkedIn: If profile is publicly accessible in principle can get Name, headline and work experience that shows on the website.
+###Facebook:
+1. If profile is publicly accessible (i.e. can view profile without being logged), can get (a partial list of) facebook likes and name.
 
-Other observations:
-  Pictures from Fb, instagram and twitter have their metadate stripped.
-  Entity resolution
+###LinkedIn:
+1.If profile is publicly accessible in principle can get Name, headline and work experience that shows on the website.
+
+## Other observations:
+
+1. Pictures from Fb, instagram and twitter have their metadate stripped.
+2. Entity resolution
 
 
 Twitter, Instagram, Linkedin? Facebook adds the likes only...
