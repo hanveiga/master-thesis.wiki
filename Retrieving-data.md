@@ -1,8 +1,11 @@
 2014-11-18 11:13
 # Apis:
-  ## Twitter:
+## Twitter:   
+
 1. Can download up to 3200 most recent tweets, access followers / friends. Tweepy is the python support for the API. 
+
 2. A lot of tweets are not geo-tagged. :(
+
 2. Can specify a stream to find tweets near location.
 
   Instagram: Have not played with it much yet but it appears to be pretty open too. Quick play using: url(http://instagram.com/developer/api-console/)[api-console]. Can retrieve posts, followers, following.
