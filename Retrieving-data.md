@@ -1,11 +1,5 @@
 2014-11-18 11:13
 
-# Questions:
-
-- Which way to store data?
-- Asking for: likes, location, hometown, name (could ask for statuses, education and workplace and sort of avoid scraping linkedin)?
-- How to incentive user to participate in task?
-
 # Data
 
 ## Apis
