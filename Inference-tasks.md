@@ -1,1 +1,0 @@
-Measure the increase of entity linking capacities given more and more information.
