@@ -4,7 +4,7 @@
 **Total number of cities:** 2705    
 **Total number of countries:** 60    
 **Total number of venue types:** 532    
-**Total number of users:** 279
+**Total number of users:** 279  
 **Total number of venue categories appearing: **  76520 (differs from number of check-ins because we count the multiple categories per venue)
 
 ### Breakdown by venue type
