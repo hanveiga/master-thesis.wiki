@@ -32,3 +32,4 @@ By subcategories (Example:)
 | 100| 61.11  | 85 |
 
 ### Breakdown by country
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/pics/country.png)
