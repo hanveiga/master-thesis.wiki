@@ -16,7 +16,7 @@
 
 ### Results
 Error Lower bound: 0    
-Error Upper bound: max-min * num_test_users = ~200
+Error Upper bound: max-min * num_test_users = 25*3 = 75
 
 | Model | Error (10 folds) | | | |
 | ------- |:----:| -----:|--------:| -----:|
