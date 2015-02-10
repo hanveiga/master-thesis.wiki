@@ -7,6 +7,8 @@
 
 **Test set:**
 
+### Results:
+
 ## Task 2
 **Description:** Train regression to predict the average spending of the user based on their twitter feed.
 
@@ -18,3 +20,6 @@
 
 **Test set:**
 
+### Results
+Error Lower bound: 0    
+Error Upper bound: max-min * num_users = 1116
