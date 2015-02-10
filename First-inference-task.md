@@ -14,12 +14,6 @@
 
 **Validation procedure:** Measure RMSE.
 
-
-**Training set:**
-
-
-**Test set:**
-
 ### Results
 Error Lower bound: 0    
 Error Upper bound: max-min * num_test_users = ~200
