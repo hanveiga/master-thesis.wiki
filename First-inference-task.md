@@ -24,6 +24,6 @@
 Error Lower bound: 0    
 Error Upper bound: max-min * num_users = 1116
 
-| Model | Error | | | |
+| Model | Error (10 folds) | | | |
 | ------- |:----:| -----:|--------:| -----:|
 | LinearRegression  | 11.73379  | - | -  |-  |
