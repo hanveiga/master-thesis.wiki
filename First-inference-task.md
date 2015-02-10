@@ -22,8 +22,11 @@
 
 ### Results
 Error Lower bound: 0    
-Error Upper bound: max-min * num_users = 1116
+Error Upper bound: max-min * num_test_users = ~200
 
 | Model | Error (10 folds) | | | |
 | ------- |:----:| -----:|--------:| -----:|
 | LinearRegression  | 11.73379  | - | -  |-  |
+
+### Observations
+Loss function for task 2 should be adjusted. Even if it looks like there's a "small" error - missed by 0.5 - it's actually a lot. Weight the error more, or have an "exponential type" error (or something).
