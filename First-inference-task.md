@@ -11,13 +11,8 @@ Music Venue
 High School
 Vegetarian / Vegan Restaurant AND Vegetarian
 
-Gym / Fitness Center   
-[error, recall, precision, truenegrate, accuracy]   
-
 #### Gaussian NaiveBayes with full hashtag corpus
-**Gym:**     
-
-
+**Gym / Fitness Center:**     
 
 | Folds | Recall % | Precision % | True Neg Rate % | Accuracy % |
 | ------- |:-----:|--------:| -----:|----:|
