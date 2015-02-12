@@ -34,10 +34,11 @@ RMSE Upper bound: sqrt((max-min)^9 * num_test_users)
 
 | Folds | Error | 
 | ------- |-----:|
-| 10  | 21.96% |
-| 20  | 22.68% |
-| 40  |  20.99% |
-| 100  |  20.99% |
+| 10  | 29.90% |
+| 20  | 27.13% |
+| 40  |  24.55% |
+| 100  | 20.49% |
+
 
 ### Observations
 Loss function for task 2 should be adjusted. Even if it looks like there's a "small" error - missed by 0.5 - it's actually a lot. Weight the error more, or have an "exponential type" error (or something).
