@@ -19,12 +19,12 @@ Gym / Fitness Center
 
 
 
-| Folds | Error (raw) | Recall % | Precision % | True Neg Rate % | Accuracy % |
-| ------- |:----:| -----:|--------:| -----:|----:|
-| 10  | 10.8 | 21.96% | 39.18 % | 84.14 %  | 66.76 % |
-| 20  |   | - | -  |-  | |
-| 40  |   | - | -  |-  | |
-| 100  |   | - | -  |-  | |
+| Folds | Recall % | Precision % | True Neg Rate % | Accuracy % |
+| ------- |:-----:|--------:| -----:|----:|
+| 10  | 21.96% | 39.18 % | 84.14 %  | 66.76 % |
+| 20  | 22.68% | 40.43%  | 83.80 %  | 66.69 % |
+| 40  |  20.99% | 43.51 %| 83.59% | 67.26% |
+
 
 ## Task 2
 **Description:** Train regression to predict the average spending of the user based on their twitter feed.
