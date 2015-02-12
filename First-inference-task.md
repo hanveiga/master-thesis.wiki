@@ -1,10 +1,10 @@
 ## Task 1
-**Description:** Train 1 class classifiers on several venues (picked according to specificity and data abundance). Given a twitter timeline, predict whether the user visits this type of venues of not. (Whether a check in in this type of venue has been observed)
+**Description:** Train 1 class classifiers on several venues (picked according to specificity and data abundance). Given a twitter timeline, predict whether the user visits this type of venues of not. (Whether a check in in this type of venue has been observed).   
+Several venue types were chosen manually, where the venue types that can, in a way, describe behaviour or interest of the user. For instance, if user goes to Art museums, maybe the user has an interest in art, if user checks in to university, they may be associated to university, if user checkins into Night clubs, they might like to go out at night. Conversely, knowing whether a user is likely to visit "Food" type venue doesn't give us much information about their interests/ behaviour because majority of the users do that. These are purely speculative choices and in addition, the number of raw checkins observed were also a key reason to choose these particular type of venues, because if there are too little checkins in our dataset, there's probably little to be learned there.
 
 **Validation procedure:** If user has checkedin in this type of venue or not.
 
 ### Results:
-Several venue types were chosen manually, where the venue types that can, in a way, describe behaviour or interest of the user. For instance, if user goes to Art museums, maybe the user has an interest in art, if user checks in to university, they may be associated to university, if user checkins into Night clubs, they might like to go out at night. Conversely, knowing whether a user is likely to visit "Food" type venue doesn't give us much information about their interests/ behaviour because majority of the users do that. These are purely speculative choices and in addition, the number of raw checkins observed were also a key reason to choose these particular type of venues, because if there are too little checkins in our dataset, there's probably little to be learned there.
 
 Rock club
 Art Museum
