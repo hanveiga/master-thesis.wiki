@@ -11,8 +11,11 @@ Music Venue
 High School
 Vegetarian / Vegan Restaurant AND Vegetarian
 
-Gym / Fitness Center
-[error, recall, precision, truenegrate, accuracy]
+Gym / Fitness Center   
+[error, recall, precision, truenegrate, accuracy]   
+
+
+
 | Folds | Error | Recall | Precision | True Neg Rate | Accuracy |
 | ------- |:----:| -----:|--------:| -----:|----:|
 | 10  |   | - | -  |-  | |
