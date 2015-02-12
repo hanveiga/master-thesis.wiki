@@ -32,7 +32,7 @@ RMSE Upper bound: sqrt((max-min)^9 * num_test_users)
 
 ### Linear regression     
 
-| Folds | Error | 
+| Folds | Error % of upper bound | 
 | ------- |-----:|
 | 10  | 29.90% |
 | 20  | 27.13% |
