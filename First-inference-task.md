@@ -15,9 +15,10 @@ Gym / Fitness Center
 [error, recall, precision, truenegrate, accuracy]   
 
 #### Gaussian NaiveBayes with full hashtag corpus
+**Gym:**     
 | Folds | Error | Recall | Precision | True Neg Rate | Accuracy |
 | ------- |:----:| -----:|--------:| -----:|----:|
-| 10  |   | - | -  |-  | |
+| 10  | 10.8   | 0.22 | 0.39 | 0.84  | 0.67 |
 | 20  |   | - | -  |-  | |
 | 40  |   | - | -  |-  | |
 | 100  |   | - | -  |-  | |
