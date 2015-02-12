@@ -6,14 +6,19 @@ Several venue types were chosen manually, where the venue types that can, in a w
 
 ### Results:
 
-Rock club
-Art Museum
-University
 Nightclub
 Music Venue
 High School
 Vegetarian / Vegan Restaurant AND Vegetarian
+
 Gym / Fitness Center
+[error, recall, precision, truenegrate, accuracy]
+| Folds | Error | Recall | Precision | True Neg Rate | Accuracy |
+| ------- |:----:| -----:|--------:| -----:|----|
+| 10  |   | - | -  |-  | |
+| 20  |   | - | -  |-  | |
+| 40  |   | - | -  |-  | |
+| 100  |   | - | -  |-  | |
 
 ## Task 2
 **Description:** Train regression to predict the average spending of the user based on their twitter feed.
