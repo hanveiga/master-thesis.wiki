@@ -19,9 +19,9 @@ Gym / Fitness Center
 
 
 
-| Folds | Error | Recall | Precision | True Neg Rate | Accuracy |
+| Folds | Error (raw) | Recall % | Precision % | True Neg Rate % | Accuracy % |
 | ------- |:----:| -----:|--------:| -----:|----:|
-| 10  | 10.8 | 0.22 | 0.39 | 0.84  | 0.67 |
+| 10  | 10.8 | 21.% | 39. % | 84. %  | 66. % |
 | 20  |   | - | -  |-  | |
 | 40  |   | - | -  |-  | |
 | 100  |   | - | -  |-  | |
