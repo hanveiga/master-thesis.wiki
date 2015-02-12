@@ -14,8 +14,7 @@ Vegetarian / Vegan Restaurant AND Vegetarian
 Gym / Fitness Center   
 [error, recall, precision, truenegrate, accuracy]   
 
-
-
+#### Gaussian NaiveBayes with full hashtag corpus
 | Folds | Error | Recall | Precision | True Neg Rate | Accuracy |
 | ------- |:----:| -----:|--------:| -----:|----:|
 | 10  |   | - | -  |-  | |
