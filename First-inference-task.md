@@ -42,3 +42,11 @@ RMSE Upper bound: sqrt((max-min)^9 * num_test_users)
 
 ### Observations
 Loss function for task 2 should be adjusted. Even if it looks like there's a "small" error - missed by 0.5 - it's actually a lot. Weight the error more, or have an "exponential type" error (or something).
+
+## Task 3
+Start with a short amount of hashtags and increment the hashtags and measure improvement of the prediction of whether the user is likely to visit different type of venues. 
+
+1. Train multiple binary classifiers for venue type. E.g. Vegan Restaurants, Gym, High School, etc.
+1.1. Use heuristic to find places with enough check-ins and enough users checking in
+
+2. Take test users and truncate their hashtags vector. Predict the likelihood of them visiting the places. Increase the truncated vector, predict again, etc... See if prediction becomes more accurate as we introduce more hashtags. Plot overall error, per user and mean accross all test users.
