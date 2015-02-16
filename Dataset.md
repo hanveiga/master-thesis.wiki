@@ -28,3 +28,11 @@ By subcategories (Example:)
 
 ### Breakdown by country
 ![](https://dl.dropboxusercontent.com/u/7825087/thesis/pics/country.png)
+
+### Most visited venue type
+Accross different users. Each user contributes +1 value (if they were ever observed in this venue type). Thus, a venue type attains the "maximum value" when all users were observed there.
+
+| Venue type    | % users who visited |
+| ------------- | -----:|
+| Hello | no |
+
