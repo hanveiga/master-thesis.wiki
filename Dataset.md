@@ -34,5 +34,35 @@ Accross different users. Each user contributes +1 value (if they were ever obser
 
 | Venue type    | % users who visited |
 | ------------- | -----:|
-| Hello | no |
+| American Restaurant | 75.3846153846 |
+| Bar | 73.5384615385 |
+| Coffee Shop | 70.4615384615 |
+| Café | 68.3076923077 |
+| Burger Joint | 61.2307692308 |
+| Pizza Place | 60.9230769231 |
+| Hotel | 60.3076923077 |
+| Restaurant | 58.4615384615 |
+| Breakfast Spot | 53.2307692308 |
+| Mall | 53.2307692308 |
+| Italian Restaurant | 51.0769230769 |
+| Movie Theater | 50.7692307692 |
+| Mexican Restaurant | 50.7692307692 |
+| General Entertainment | 50.4615384615 |
+| Fast Food Restaurant | 48.6153846154 |
+| Building | 48.6153846154 |
+| Department Store | 48.3076923077 |
+| Music Venue | 48.0 |
+| Airport | 47.6923076923 |
+| Park | 46.7692307692 |
+| Asian Restaurant | 46.7692307692 |
+| Office | 46.1538461538 |
+| Sandwich Place | 44.9230769231 |
+| Event Space | 44.6153846154 |
+| Multiplex | 44.0 |
+| Grocery Store | 44.0 |
+| Bakery | 44.0 |
+| Pub | 43.3846153846 |
+| Seafood Restaurant | 41.8461538462 |
+| Steakhouse | 40.9230769231 |
+
 
