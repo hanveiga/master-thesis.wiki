@@ -50,3 +50,29 @@ Start with a short amount of hashtags and increment the hashtags and measure imp
 1.1. Use heuristic to find places with enough check-ins and enough users checking in
 
 2. Take test users and truncate their hashtags vector. Predict the likelihood of them visiting the places. Increase the truncated vector, predict again, etc... See if prediction becomes more accurate as we introduce more hashtags. Plot overall error, per user and mean accross all test users.
+
+## Task 3: Dab into Progressive prediction
+**Setup:**
+0. Built heuristic to find venues which are most visited in the user universe.
+1. Train several the classifiers as in task 1 - 20 most visited venues, for instance.   
+2. For the test cases, truncate the hashtag vector
+3. Make prediction vector (each entry i attains value 0 or 1, whether user goes to venue type i) - record error
+4. Increment hashtag vector
+5. Predict and record error
+6. Repeat until we recover the full hashtag vector
+
+We hope to see if accuracy increases as we add more information.
+
+The first plots we get are terrible:
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/pics/looks_bad.png)
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/pics/looks_less_bad.png)
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/pics/err.png)
+
+Why is this so awful? My main hipothesis is that probably because our classifiers were not so good in the first place. Secondly, we probably don't have enough data - as in, maybe the hashtag universe is so sparse there's very little overlap between each user's usage of hashtags. 
+
+What do?
+1. Try to get train better classifiers. Do feature engineering, consider not just using hashtags (Although that seemed to be a nice thing...)
+2. Choose the venues to build the classifiers on in a better way - incorporate the hierachical categories of the places.
