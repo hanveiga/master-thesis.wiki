@@ -1,5 +1,10 @@
 Setup:
-One class classifiers for:
+One class classifiers for the following venues:
+
+|Venue Type | % users visited |
+|-----|--------|
+| | |
+
 (u'School', 0.3554006968641115)
 (u'City', 0.3519163763066202)
 (u'Miscellaneous Shop', 0.34843205574912894)
