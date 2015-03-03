@@ -26,9 +26,11 @@ One class classifiers for the following venues:
 
 
 These are the automatically chosen venues from the **60th to the 80th** most visited ones.
-Starting with **10 hashtags** and adding **50 hashtags** at a time.
-
+Starting with **10 hashtags** and adding **50 hashtags** at a time. The hashtags are ordered in time.
+ 
 Cross validation with **20 folds** was performed, and the accuracy values measured:
 
 
 What happens in the middle of the graph is that majority of the users don't have more hashtags, so there are only a few points contributing for this result.
+
+Comment: There are too many parameters to adjust... 
