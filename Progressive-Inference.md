@@ -25,10 +25,10 @@ One class classifiers for the following venues:
 | New American Restaurant | 28.92 |
 
 
-These are the automatically chosen venues from the 60th to the 80th most visited ones.
-Starting with 100 hashtags and adding 50 hashtags at a time.
+These are the automatically chosen venues from the **60th to the 80th** most visited ones.
+Starting with **10 hashtags** and adding **50 hashtags** at a time.
 
-Cross validation with 20 folds was performed, and the accuracy values measured:
-![](https://dl.dropboxusercontent.com/u/7825087/thesis/pics/errors_mar_3_mean_2.png)
+Cross validation with **20 folds** was performed, and the accuracy values measured:
+
 
 What happens in the middle of the graph is that majority of the users don't have more hashtags, so there are only a few points contributing for this result.
