@@ -30,6 +30,9 @@ Starting with **10 hashtags** and adding **50 hashtags** at a time. The hashtags
  
 Cross validation with **20 folds** was performed, and the accuracy values measured:
 
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/pics/errors_mar3_mean_2.png)
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/pics/errors_mar3_mean.png)
 
 What happens in the middle of the graph is that majority of the users don't have more hashtags, so there are only a few points contributing for this result.
 
