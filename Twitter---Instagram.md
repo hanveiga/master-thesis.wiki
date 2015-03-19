@@ -27,6 +27,8 @@ Inference from Twitter to Foursquare
 
 Some seem to work...
 
+!(https://dl.dropboxusercontent.com/u/7825087/thesis/pics/learningcurve_church_ensamble.png)[]
+
 Some seem a lot worse...
 
 One reason could be that because there are a lot more negatives than positives, the first few predictions will give majority 0's, so by default the accuracy will be better. Need to plot the other curves.
