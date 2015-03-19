@@ -394,3 +394,18 @@ One reason could be that because there are a lot more negatives than positives, 
 
 Classifier: Adaboost
 Inference from Twitter + Instagram to Foursquare
+
+# Quantifying the value of information:
+1. Directly from the tweet
+2. Recommender system idea. For instance, imagine we have a set of ads to show - like, ads about bars, gyms, etc. How do we rank the ads such that the user is more likely to click. The user is more likely to click if he indeed attends this type of venues. 
+How would this work?
+
+1. Present ads. Is the user likely to click? (i.e. have they visited these places)
+2. Introduce information about the user to recommender system
+3. Rerank ads and present them to user. Is the user going to click on them? Record the number of clicks.
+4. Introduce more information about the user to rerank ads.
+5. When is the ranking most effective?
+
+User loses privacy when, by introducing more information about the user, the system can make better recommendations.
+
+User is private when, even introducing most information, the recommender system performs equal to the average user or equal to the beginning.
