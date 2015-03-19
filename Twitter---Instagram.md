@@ -381,3 +381,16 @@ union, 0.02
 veggie, 0.02
 voted, 0.02
 [ 13.66666667   0.13425926   0.18253968   0.87253752   0.77956989]
+
+# Progressive prediction:
+Classifier: Adaboost
+Inference from Twitter to Foursquare
+
+Some seem to work...
+
+Some seem a lot worse...
+
+One reason could be that because there are a lot more negatives than positives, the first few predictions will give majority 0's, so by default the accuracy will be better. Need to plot the other curves.
+
+Classifier: Adaboost
+Inference from Twitter + Instagram to Foursquare
