@@ -396,8 +396,10 @@ Classifier: Adaboost
 Inference from Twitter + Instagram to Foursquare
 
 # Quantifying the value of information:
-1. Directly from the tweet
-2. Recommender system idea. For instance, imagine we have a set of ads to show - like, ads about bars, gyms, etc. How do we rank the ads such that the user is more likely to click. The user is more likely to click if he indeed attends this type of venues. 
+1. Which tweet contains more information? 
+The one that will contain the words / features which our classifier prefers for a given task. 
+
+2. Quantify the value of the tweet / profile using recommender systems. For instance, imagine we have a set of ads to show - like, ads about bars, gyms, etc. How do we rank the ads such that the user is more likely to click. The user is more likely to click if he indeed attends this type of venues. 
 How would this work?
 
 1. Present ads. Is the user likely to click? (i.e. have they visited these places)
@@ -406,6 +408,6 @@ How would this work?
 4. Introduce more information about the user to rerank ads.
 5. When is the ranking most effective?
 
-User loses privacy when, by introducing more information about the user, the system can make better recommendations.
+User loses privacy when, by introducing more information about the user, the system can make better recommendations. The monetary value associated to this is whether the ad is likely to get clicked or not.
 
 User is private when, even introducing most information, the recommender system performs equal to the average user or equal to the beginning.
