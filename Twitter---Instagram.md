@@ -31,6 +31,8 @@ Some seem to work...
 
 Some seem a lot worse...
 
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/pics/pics_accuracy0.png)
+
 One reason could be that because there are a lot more negatives than positives, the first few predictions will give majority 0's, so by default the accuracy will be better. Need to plot the other curves.
 
 Classifier: Adaboost
