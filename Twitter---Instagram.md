@@ -27,7 +27,7 @@ Inference from Twitter to Foursquare
 
 Some seem to work...
 
-!(https://dl.dropboxusercontent.com/u/7825087/thesis/pics/learningcurve_church_ensamble.png)[]
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/pics/learningcurve_church_ensamble.png)
 
 Some seem a lot worse...
 
