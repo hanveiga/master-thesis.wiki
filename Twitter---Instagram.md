@@ -9,38 +9,14 @@ Best classifier: Adaboost
 | Church   | 77.4 | 77.1 | 60.3 | 88.4| (1000, .02) (church, .09) (sea, .02) (church, .07) (handle, .02) (la, .02) (st, .02) (buena, .02) (church, .09) (mile, .02) (nike, .02) (wi, .02)|
 | Wine Bar   | 73.1 | 36.1 | 25.3 | 86.8| (honda, .02) (denny, .02) (especially, .02) (games, .02) (mcdonald, .02) (wine, .02) (york, .02) (80, .02) (kitchen, .02) (manchester, .02) (oops, .02) (rack, .02) (represent, .02) (wine, .02) (york, .03) |
 | Gym   | 71.0 | 63.13 | 69.0 | 72.9 | (brotheri, .02) (fitness, .03) (gym, .03) (ymca, .02) (door, .02) (fitness, .03) (gym, .03) (wine, .02) (drink, .02) (fitness, .02) (good, .02) (gym, .03) (pic, .02) (wine, .02) (ymca, .02)  |
-| Gym / Fitness Center   | 71.0 | 63.13 | 69.0 | 72.9 | (brotheri, .02) (fitness, .03) (gym, .03) (ymca, .02) (door, .02) (fitness, .03) (gym, .03) (wine, .02) (drink, .02) (fitness, .02) (good, .02) (gym, .03) (pic, .02) (wine, .02) (ymca, .02)  |
+| Gym / Fitness Center   | 68.0 | 54.7 | 51.4 | 76.85 | fitness, 0.02
+gym, .04 ipad, .02 nice, .02 salon, .02 spa, .03 worki, .02 workout, .02 ymca, .02 defender, .02 fitness, .03 gym, .03 spa, .02 vintage, .02 82, .02 fitness, .04 gym, .02 niece, .02 spa, .02 workout, .02 ymca, .02  |
 | Concert Hall   | 71.0 | 63.13 | 69.0 | 72.9 | (brotheri, .02) (fitness, .03) (gym, .03) (ymca, .02) (door, .02) (fitness, .03) (gym, .03) (wine, .02) (drink, .02) (fitness, .02) (good, .02) (gym, .03) (pic, .02) (wine, .02) (ymca, .02)  |
 | Theater   | 71.0 | 63.13 | 69.0 | 72.9 | (brotheri, .02) (fitness, .03) (gym, .03) (ymca, .02) (door, .02) (fitness, .03) (gym, .03) (wine, .02) (drink, .02) (fitness, .02) (good, .02) (gym, .03) (pic, .02) (wine, .02) (ymca, .02)  |
 | Resort   | 71.0 | 63.13 | 69.0 | 72.9 | (brotheri, .02) (fitness, .03) (gym, .03) (ymca, .02) (door, .02) (fitness, .03) (gym, .03) (wine, .02) (drink, .02) (fitness, .02) (good, .02) (gym, .03) (pic, .02) (wine, .02) (ymca, .02)  |
 | Museum   | 71.0 | 63.13 | 69.0 | 72.9 | (brotheri, .02) (fitness, .03) (gym, .03) (ymca, .02) (door, .02) (fitness, .03) (gym, .03) (wine, .02) (drink, .02) (fitness, .02) (good, .02) (gym, .03) (pic, .02) (wine, .02) (ymca, .02)  |
 | Performing Arts Venue   | 71.0 | 63.13 | 69.0 | 72.9 | (brotheri, .02) (fitness, .03) (gym, .03) (ymca, .02) (door, .02) (fitness, .03) (gym, .03) (wine, .02) (drink, .02) (fitness, .02) (good, .02) (gym, .03) (pic, .02) (wine, .02) (ymca, .02)  |
 
-
-Venue:  Gym / Fitness Center
-194
-fitness, 0.02
-gym, 0.04
-ipad, 0.02
-nice, 0.02
-salon, 0.02
-spa, 0.03
-worki, 0.02
-workout, 0.02
-ymca, 0.02
-defender, 0.02
-fitness, 0.03
-gym, 0.03
-spa, 0.02
-vintage, 0.02
-82, 0.02
-fitness, 0.04
-gym, 0.02
-niece, 0.02
-spa, 0.02
-workout, 0.02
-ymca, 0.02
-[ 19.66666667   0.51388889   0.54722222   0.76858814   0.6827957 ]
 Venue:  Concert Hall
 162
 baltimore, 0.02
