@@ -36,7 +36,7 @@ Some seem a lot worse...
 One reason could be that because there are a lot more negatives than positives, the first few predictions will give majority 0's, so by default the accuracy will be better. Need to plot the other curves.
 
 ### Balancing the classes:
-Oversampling the minority class in the training set.
+Oversampling the minority class in the training set, such that the minority class has 35% of representation.
 Some venues start making sense, but some are still nonsense - flat learning curves, which is pretty weird.
 Twitter data, adaboost.
 
