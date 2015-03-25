@@ -35,6 +35,20 @@ Some seem a lot worse...
 
 One reason could be that because there are a lot more negatives than positives, the first few predictions will give majority 0's, so by default the accuracy will be better. Need to plot the other curves.
 
+### Balancing the classes:
+Oversampling the minority class in the training set.
+Some venues start making sense, but some are still nonsense - flat learning curves, which is pretty weird.
+Twitter data, adaboost.
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/learning%20curves/balanced_classes_mar_25_0.png)
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/learning%20curves/balanced_classes_mar_25_1.png)
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/learning%20curves/balanced_classes_mar_25_5.png)
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/learning%20curves/balanced_classes_mar_25_5.png)
+
+
 Classifier: Adaboost
 Inference from Twitter + Instagram to Foursquare
 
