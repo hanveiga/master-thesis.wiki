@@ -46,7 +46,7 @@ Twitter data, adaboost.
 
 ![](https://dl.dropboxusercontent.com/u/7825087/thesis/learning%20curves/balanced_classes_mar_25_5.png)
 
-![](https://dl.dropboxusercontent.com/u/7825087/thesis/learning%20curves/balanced_classes_mar_25_5.png)
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/learning%20curves/balanced_classes_mar_25_8.png)
 
 
 Classifier: Adaboost
