@@ -48,6 +48,21 @@ Twitter data, adaboost.
 
 ![](https://dl.dropboxusercontent.com/u/7825087/thesis/learning%20curves/balanced_classes_mar_25_8.png)
 
+Oversampling the minority class in the training set, such that the minority class has 45% of representation.
+No significant change.
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/learning%20curves/balanced_classes_mar_26_0.png)
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/learning%20curves/balanced_classes_mar_26_1.png)
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/learning%20curves/balanced_classes_mar_26_5.png)
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/learning%20curves/balanced_classes_mar_26_8.png)
+
+Sanity check, we perform the same experiment always setting the label to 'Not visiting venue', and see if the accuracy changes. The thing is, if it doesn't, we know our classifier is always predicting 'Not going to venue', despite balancing the classes.
+
+
+
 
 Classifier: Adaboost
 Inference from Twitter + Instagram to Foursquare
