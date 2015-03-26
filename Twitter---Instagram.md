@@ -61,8 +61,15 @@ No significant change.
 
 Sanity check, we perform the same experiment always setting the label to 'Not visiting venue', and see if the accuracy changes. The thing is, if it doesn't, we know our classifier is always predicting 'Not going to venue', despite balancing the classes.
 
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/learning%20curves/balanced_classes_alwaysnegative_mar_26_0.png)
 
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/learning%20curves/balanced_classes_alwaysnegative_mar_26_1.png)
 
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/learning%20curves/balanced_classes_alwaysnegative_mar_26_5.png)
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/learning%20curves/balanced_classes_alwaysnegative_mar_26_8.png)
+
+Well, that's awkward. :<
 
 Classifier: Adaboost
 Inference from Twitter + Instagram to Foursquare
