@@ -90,3 +90,29 @@ How would this work?
 User loses privacy when, by introducing more information about the user, the system can make better recommendations. The monetary value associated to this is whether the ad is likely to get clicked or not.
 
 User is private when, even introducing most information, the recommender system performs equal to the average user or equal to the beginning.
+
+
+## Similarity measure
+1. Two vectors should have high similarity (near 1) if one is contained in the other.
+2. Two vectors should have low similarity if the vocabulary in each is very distinct.
+3. Similarity = 1 is attained if we compare the same vectors
+4. Similarity = 0 is attained if we compare two vectors with completely disjoint vocabulary
+
+For point 2,3,4, the cosine similarity works decently.
+
+Below are the results of similarity for different scenarios with vectors:
+Vector A: 10 tweets
+Vector B: Subset of A, tweets
+sim(A,B) = [ 0.94911376]
+
+Vector A: 10 tweets
+Vector B: 10 tweets, not necessarily completely disjoint
+sim(A,B) = [ 0.947778711]
+
+The only problem is that when vector A is contained in vector B, we can still have a "big" distance.
+Vector A: 100 tweets
+Vector B: Subset of A, containing 25 tweets
+sim(A,B) = [ 0.47778711]
+
+Which makes sense,  if we actually look at what happens in the dot product...
+
