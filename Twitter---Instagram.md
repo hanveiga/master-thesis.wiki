@@ -107,7 +107,7 @@ sim(A,B) = [ 0.94911376]
 
 Vector A: 10 tweets
 Vector B: 10 tweets, not necessarily completely disjoint
-sim(A,B) = [ 0.947778711]
+sim(A,B) = [ 0.65]
 
 The only problem is that when vector A is contained in vector B, we can still have a "big" distance.
 Vector A: 100 tweets
