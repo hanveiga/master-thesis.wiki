@@ -100,6 +100,7 @@ User is private when, even introducing most information, the recommender system 
 
 For point 2,3,4, the cosine similarity works decently.
 
+### Cosine similarity
 Below are the results of similarity for different scenarios with vectors:
 Vector A: 10 tweets
 Vector B: Subset of A, tweets
@@ -116,6 +117,10 @@ sim(A,B) = [ 0.47778711]
 
 Which makes sense,  if we actually look at what happens in the dot product...
 
+### Similarity
+For a new vector b, this measure computes the percentage of new terms in relation with vector a over the total amount of terms in vector b. This is to express the novelty of the term.
+
+Looking at the points 1-4, our measure fulfills these.
 
 ![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/30march_0_accuracy.png)
 ![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/30march_1_accuracy.png)
