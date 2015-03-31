@@ -121,5 +121,10 @@ Which makes sense,  if we actually look at what happens in the dot product...
 ![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/30march_1_accuracy.png)
 ![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/30march_2_accuracy.png)
 
+So plotting the curves of recall, precision (and others) we can see that there's something happening, although the accuracy stays the same. There's a trade-off between true negative rate and recall/precision, as it can be seen in the graphs.
+
+Below is shown the novelty of the added tweets using cosine similarity:
+
 ![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/31march_0_accuracy_gain.png)
+
 
