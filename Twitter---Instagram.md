@@ -116,3 +116,10 @@ sim(A,B) = [ 0.47778711]
 
 Which makes sense,  if we actually look at what happens in the dot product...
 
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/30march_0_accuracy.png)
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/30march_1_accuracy.png)
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/30march_2_accuracy.png)
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/31march_0_accuracy_gain.png)
+
