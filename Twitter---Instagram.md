@@ -20,6 +20,13 @@ Best classifier: Adaboost
 | Gym   | 68.3 | 61.5 | 59.0 | 74.8| (center, .02) (fitness, .04) (gym, .02) (iced, .02) (selection, .02) (shit, .02) (center, .02) (fitness, .03) (gym, .02) (fitness, .03) (gym, .03) (pic, .02) (wine, .02) (ymca, .02) |
 | Gym / Fitness Center  | 71.5 | 59.7 | 54.7 | 80.2| (calorie, .02) (fitness, .03) (gym, .05) (niece, .02) (salon, .02) (spa, .02) (worki, .02) (ymca, .03) (fitness, .04) (fuel, .02) (gym, .02) (niece, .02) (fitness, .03) (gym, .02) (gymi, .02) (niece, .03) (spa, .02) (weird, .02) (workout, .02) (ymca, .02) |
 
+## Oversampling the minority class:
+### Using twitter data
+
+
+### Using twitter + instagram data
+
+
 
 # Progressive prediction:
 Classifier: Adaboost
