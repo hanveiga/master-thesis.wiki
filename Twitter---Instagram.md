@@ -26,6 +26,14 @@ Without exploring too much in detail, there seems like there is a general tenden
 Note: twitter only / insta+twitter
 
 ### No oversampling
+
+Average performance across 40 venues:      
+
+| Accuracy | Precision | Recall | True Neg rate |
+| --------- |:-------|----|------|
+| 69.7 / 69.5 | 50.7 / 50.2  | 42.2 / 41.3 | 81.3 / 81.5 |
+
+
 | Venue | Accuracy | Precision | Recall  | True Neg. Rate |
 | ------------- |:-------------|:-----|:-----|:-----|
 | City | 0.68 /  0.70 | 0.53 /  0.58 | 0.46 /  0.57 | 0.79 /  0.77 |
@@ -68,13 +76,6 @@ Note: twitter only / insta+twitter
 | Taco Place | 0.69 /  0.68 | 0.48 /  0.47 | 0.41 /  0.40 | 0.79 /  0.79 |
 | Church | 0.74 /  0.75 | 0.70 /  0.74 | 0.57 /  0.58 | 0.85 /  0.87 |
 | Salon / Barbershop | 0.66 /  0.63 | 0.54 /  0.49 | 0.47 /  0.49 | 0.76 /  0.71 |
-
-Average performance across 40 venues:      
-
-| Accuracy | Precision | Recall | True Neg rate |
-| --------- |:-------|----|------|
-| 0.70 | 0.51 | 0.42 | 0.81 |
-| 0.70 | 0.50 | 0.41 | 0.82 |
 
 ### Oversampling minority class to have 35%
 
