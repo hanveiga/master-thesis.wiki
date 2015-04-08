@@ -146,6 +146,93 @@ Best classifier: Adaboost
 | Church | 0.74 | 0.61| 0.53| 0.84 |
 | Salon / Barbershop | 0.66 | 0.53| 0.41| 0.80 |
 
+### Oversampling minority class 45%
+
+| Venue | Accuracy | Precision | Recall  | True Neg. Rate |
+| ------------- |:-------------|:-----|:-----|:-----| 
+| City | 0.63 | 0.45| 0.41| 0.75 |
+| Automotive Shop | 0.67 | 0.40| 0.34| 0.80 |
+| Concert Hall | 0.68 | 0.36| 0.26| 0.83 |
+| Cocktail Bar | 0.66 | 0.49| 0.46| 0.76 |
+| Gastropub | 0.68 | 0.49| 0.40| 0.81 |
+| Museum | 0.68 | 0.40| 0.33| 0.81 |
+| Wine Bar | 0.73 | 0.47| 0.33| 0.87 |
+| Spiritual Center | 0.68 | 0.59| 0.50| 0.80 |
+| Lounge | 0.70 | 0.58| 0.53| 0.79 |
+| Performing Arts Venue | 0.65 | 0.49| 0.40| 0.78 |
+| Residential Building (Apartment / Condo) | 0.70 | 0.36| 0.25| 0.84 |
+| Dessert Shop | 0.69 | 0.51| 0.37| 0.83 |
+| Beach | 0.71 | 0.34| 0.21| 0.88 |
+| Brewery | 0.68 | 0.47| 0.37| 0.82 |
+| Home (private) | 0.64 | 0.52| 0.46| 0.75 |
+| Gym | 0.67 | 0.53| 0.48| 0.77 |
+| Furniture / Home Store | 0.68 | 0.34| 0.24| 0.84 |
+| Supermarket | 0.71 | 0.58| 0.50| 0.81 |
+| Train Station | 0.75 | 0.52| 0.38| 0.88 |
+| Miscellaneous Shop | 0.66 | 0.53| 0.44| 0.78 |
+| Japanese Restaurant | 0.67 | 0.49| 0.41| 0.79 |
+| Deli / Bodega | 0.72 | 0.49| 0.39| 0.85 |
+| Sushi Restaurant | 0.68 | 0.54| 0.48| 0.79 |
+| Other Great Outdoors | 0.62 | 0.48| 0.44| 0.73 |
+| Drugstore / Pharmacy | 0.79 | 0.65| 0.53| 0.89 |
+| School | 0.69 | 0.48| 0.33| 0.84 |
+| Gas Station / Garage | 0.75 | 0.57| 0.47| 0.86 |
+| Plaza | 0.72 | 0.41| 0.28| 0.86 |
+| New American Restaurant | 0.72 | 0.46| 0.40| 0.84 |
+| Nightclub | 0.71 | 0.56| 0.47| 0.82 |
+| Beer Garden | 0.68 | 0.30| 0.26| 0.83 |
+| Electronics Store | 0.72 | 0.45| 0.38| 0.84 |
+| Ice Cream Shop | 0.67 | 0.49| 0.41| 0.80 |
+| Sports Bar | 0.66 | 0.53| 0.47| 0.76 |
+| Neighborhood | 0.63 | 0.50| 0.43| 0.76 |
+| Doctor's Office | 0.71 | 0.42| 0.35| 0.84 |
+| Resort | 0.76 | 0.58| 0.48| 0.87 |
+| Taco Place | 0.70 | 0.50| 0.42| 0.82 |
+| Church | 0.74 | 0.61| 0.53| 0.84 |
+| Salon / Barbershop | 0.66 | 0.53| 0.41| 0.80 |
+(py2.7)[hmaria@cab-e81-36 master-thesis]$ python explore_pickles.py 
+| Venue | Accuracy | Precision | Recall  | True Neg. Rate | 
+| City | 0.65 | 0.47| 0.39| 0.78 |
+| Automotive Shop | 0.68 | 0.44| 0.39| 0.80 |
+| Concert Hall | 0.69 | 0.38| 0.28| 0.83 |
+| Cocktail Bar | 0.70 | 0.56| 0.47| 0.82 |
+| Gastropub | 0.68 | 0.49| 0.39| 0.81 |
+| Museum | 0.68 | 0.41| 0.30| 0.82 |
+| Wine Bar | 0.70 | 0.40| 0.30| 0.84 |
+| Spiritual Center | 0.72 | 0.63| 0.55| 0.82 |
+| Lounge | 0.68 | 0.55| 0.52| 0.77 |
+| Performing Arts Venue | 0.65 | 0.50| 0.40| 0.79 |
+| Residential Building (Apartment / Condo) | 0.71 | 0.40| 0.32| 0.84 |
+| Dessert Shop | 0.64 | 0.40| 0.33| 0.78 |
+| Beach | 0.67 | 0.31| 0.23| 0.82 |
+| Brewery | 0.71 | 0.54| 0.41| 0.84 |
+| Home (private) | 0.64 | 0.51| 0.45| 0.75 |
+| Gym | 0.67 | 0.54| 0.46| 0.78 |
+| Furniture / Home Store | 0.71 | 0.42| 0.31| 0.85 |
+| Supermarket | 0.72 | 0.59| 0.57| 0.79 |
+| Train Station | 0.76 | 0.56| 0.47| 0.86 |
+| Miscellaneous Shop | 0.67 | 0.54| 0.46| 0.78 |
+| Japanese Restaurant | 0.68 | 0.51| 0.45| 0.80 |
+| Deli / Bodega | 0.74 | 0.52| 0.46| 0.84 |
+| Sushi Restaurant | 0.67 | 0.54| 0.48| 0.78 |
+| Other Great Outdoors | 0.61 | 0.46| 0.41| 0.73 |
+| Drugstore / Pharmacy | 0.78 | 0.63| 0.51| 0.89 |
+| School | 0.70 | 0.51| 0.40| 0.83 |
+| Gas Station / Garage | 0.76 | 0.61| 0.49| 0.87 |
+| Plaza | 0.73 | 0.43| 0.30| 0.87 |
+| New American Restaurant | 0.70 | 0.40| 0.32| 0.83 |
+| Nightclub | 0.72 | 0.59| 0.52| 0.83 |
+| Beer Garden | 0.69 | 0.33| 0.30| 0.81 |
+| Electronics Store | 0.72 | 0.47| 0.41| 0.84 |
+| Ice Cream Shop | 0.64 | 0.43| 0.33| 0.79 |
+| Sports Bar | 0.67 | 0.54| 0.53| 0.75 |
+| Neighborhood | 0.61 | 0.46| 0.36| 0.76 |
+| Doctor's Office | 0.71 | 0.42| 0.29| 0.86 |
+| Resort | 0.77 | 0.60| 0.51| 0.87 |
+| Taco Place | 0.71 | 0.54| 0.50| 0.81 |
+| Church | 0.78 | 0.66| 0.58| 0.87 |
+| Salon / Barbershop | 0.64 | 0.49| 0.44| 0.76 |
+
 
 ## Twitter + Instagram data to predict foursquare venue type check-ins
 
