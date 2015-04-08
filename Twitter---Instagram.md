@@ -17,6 +17,44 @@ Best classifier: Adaboost
 | ------------- |:-------------|:-----|:-----|:-----|
 | City | 0.68 | 0.53| 0.46| 0.79 | 
 | Automotive Shop | 0.66 | 0.44| 0.37| 0.79 | 
+| Concert Hall | 0.70 | 0.38| 0.34| 0.82 | 
+| Cocktail Bar | 0.69 | 0.50| 0.40| 0.81 | 
+| Gastropub | 0.66 | 0.47| 0.45| 0.76 | 
+| Museum | 0.71 | 0.48| 0.40| 0.82 | 
+| Wine Bar | 0.74 | 0.43| 0.32| 0.87 | 
+| Spiritual Center | 0.72 | 0.72| 0.56| 0.84 | 
+| Lounge | 0.65 | 0.52| 0.45| 0.77 | 
+| Performing Arts Venue | 0.63 | 0.54| 0.42| 0.77 | 
+| Residential Building (Apartment / Condo) | 0.73 | 0.43| 0.34| 0.86 | 
+| Dessert Shop | 0.66 | 0.40| 0.33| 0.79 | 
+| Beach | 0.74 | 0.45| 0.25| 0.90 | 
+| Brewery | 0.74 | 0.62| 0.52| 0.84 | 
+| Home (private) | 0.66 | 0.58| 0.41| 0.81 | 
+| Gym | 0.71 | 0.63| 0.64| 0.75 | 
+| Furniture / Home Store | 0.72 | 0.49| 0.30| 0.87 | 
+| Supermarket | 0.73 | 0.63| 0.54| 0.83 | 
+| Train Station | 0.81 | 0.72| 0.45| 0.93 | 
+| Miscellaneous Shop | 0.65 | 0.51| 0.48| 0.73 | 
+| Japanese Restaurant | 0.70 | 0.47| 0.47| 0.78 | 
+| Deli / Bodega | 0.74 | 0.57| 0.48| 0.85 | 
+| Sushi Restaurant | 0.67 | 0.47| 0.55| 0.73 | 
+| Other Great Outdoors | 0.64 | 0.48| 0.46| 0.73 | 
+| Drugstore / Pharmacy | 0.76 | 0.62| 0.51| 0.88 | 
+| School | 0.68 | 0.50| 0.46| 0.78 | 
+| Gas Station / Garage | 0.75 | 0.60| 0.48| 0.87 | 
+| Plaza | 0.73 | 0.40| 0.25| 0.88 | 
+| New American Restaurant | 0.69 | 0.44| 0.31| 0.84 | 
+| Nightclub | 0.69 | 0.42| 0.41| 0.79 | 
+| Beer Garden | 0.67 | 0.33| 0.23| 0.82 | 
+| Electronics Store | 0.72 | 0.52| 0.36| 0.86 | 
+| Ice Cream Shop | 0.60 | 0.40| 0.36| 0.73 | 
+| Sports Bar | 0.68 | 0.56| 0.59| 0.73 | 
+| Neighborhood | 0.64 | 0.48| 0.38| 0.78 | 
+| Doctor's Office | 0.70 | 0.36| 0.30| 0.84 | 
+| Resort | 0.77 | 0.51| 0.42| 0.88 | 
+| Taco Place | 0.69 | 0.48| 0.41| 0.79 | 
+| Church | 0.74 | 0.70| 0.57| 0.85 | 
+| Salon / Barbershop | 0.66 | 0.54| 0.47| 0.76 | 
 
 
 
