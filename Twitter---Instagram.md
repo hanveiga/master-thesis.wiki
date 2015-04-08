@@ -69,9 +69,10 @@ Note: twitter only / insta+twitter
 | Church | 0.74 /  0.75 | 0.70 /  0.74 | 0.57 /  0.58 | 0.85 /  0.87 |
 | Salon / Barbershop | 0.66 /  0.63 | 0.54 /  0.49 | 0.47 /  0.49 | 0.76 /  0.71 |
 
-Average performance across 40 venues:
+Average performance across 40 venues:      
+
 | Accuracy | Precision | Recall | True Neg rate |
-|---------|-------|----|------|
+| --------- |:-------|----|------|
 | 0.70 | 0.51 | 0.42 | 0.81 |
 | 0.70 | 0.50 | 0.41 | 0.82 |
 
