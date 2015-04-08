@@ -56,6 +56,50 @@ Best classifier: Adaboost
 | Church | 0.74 | 0.70| 0.57| 0.85 | 
 | Salon / Barbershop | 0.66 | 0.54| 0.47| 0.76 | 
 
+### Oversampling minority class to have 35%
+
+| Venue | Accuracy | Precision | Recall  | True Neg. Rate | 
+| ------------- |:-------------|:-----|:-----|:-----|
+| City | 0.68 | 0.53| 0.41| 0.81 |
+| Automotive Shop | 0.70 | 0.46| 0.37| 0.83 |
+| Concert Hall | 0.69 | 0.34| 0.22| 0.85 |
+| Cocktail Bar | 0.71 | 0.57| 0.48| 0.83 |
+| Gastropub | 0.68 | 0.49| 0.33| 0.84 |
+| Museum | 0.72 | 0.50| 0.37| 0.85 |
+| Wine Bar | 0.72 | 0.48| 0.35| 0.86 |
+| Spiritual Center | 0.70 | 0.62| 0.46| 0.84 |
+| Lounge | 0.70 | 0.59| 0.54| 0.80 |
+| Performing Arts Venue | 0.63 | 0.47| 0.34| 0.79 |
+| Residential Building (Apartment / Condo) | 0.70 | 0.34| 0.25| 0.85 |
+| Dessert Shop | 0.66 | 0.45| 0.36| 0.79 |
+| Beach | 0.69 | 0.33| 0.20| 0.86 |
+| Brewery | 0.74 | 0.60| 0.48| 0.85 |
+| Home (private) | 0.62 | 0.48| 0.38| 0.76 |
+| Gym | 0.66 | 0.53| 0.43| 0.78 |
+| Furniture / Home Store | 0.70 | 0.38| 0.26| 0.85 |
+| Supermarket | 0.73 | 0.62| 0.54| 0.83 |
+| Train Station | 0.76 | 0.54| 0.45| 0.86 |
+| Miscellaneous Shop | 0.67 | 0.53| 0.44| 0.79 |
+| Japanese Restaurant | 0.68 | 0.51| 0.42| 0.81 |
+| Deli / Bodega | 0.73 | 0.50| 0.41| 0.85 |
+| Sushi Restaurant | 0.69 | 0.56| 0.45| 0.81 |
+| Other Great Outdoors | 0.62 | 0.48| 0.38| 0.76 |
+| Drugstore / Pharmacy | 0.79 | 0.64| 0.51| 0.89 |
+| School | 0.68 | 0.48| 0.40| 0.81 |
+| Gas Station / Garage | 0.75 | 0.59| 0.43| 0.88 |
+| Plaza | 0.74 | 0.46| 0.30| 0.88 |
+| New American Restaurant | 0.74 | 0.49| 0.39| 0.86 |
+| Nightclub | 0.71 | 0.59| 0.46| 0.84 |
+| Beer Garden | 0.71 | 0.40| 0.32| 0.84 |
+| Electronics Store | 0.72 | 0.43| 0.27| 0.87 |
+| Ice Cream Shop | 0.66 | 0.48| 0.34| 0.81 |
+| Sports Bar | 0.68 | 0.57| 0.53| 0.77 |
+| Neighborhood | 0.59 | 0.43| 0.38| 0.71 |
+| Doctor's Office | 0.70 | 0.41| 0.29| 0.85 |
+| Resort | 0.76 | 0.59| 0.45| 0.88 |
+| Taco Place | 0.69 | 0.49| 0.45| 0.80 |
+| Church | 0.76 | 0.64| 0.57| 0.85 |
+| Salon / Barbershop | 0.67 | 0.53| 0.41| 0.81 |
 
 
 
