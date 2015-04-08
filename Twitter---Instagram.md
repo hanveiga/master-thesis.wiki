@@ -11,6 +11,20 @@ Best classifier: Adaboost
 | Gym   | 71.0 | 63.13 | 69.0 | 72.9 | (brotheri, .02) (fitness, .03) (gym, .03) (ymca, .02) (door, .02) (fitness, .03) (gym, .03) (wine, .02) (drink, .02) (fitness, .02) (good, .02) (gym, .03) (pic, .02) (wine, .02) (ymca, .02)  |
 | Gym / Fitness Center   | 68.0 | 54.7 | 51.4 | 76.85 | fitness, 0.02 gym, .04 ipad, .02 nice, .02 salon, .02 spa, .03 worki, .02 workout, .02 ymca, .02 defender, .02 fitness, .03 gym, .03 spa, .02 vintage, .02 82, .02 fitness, .04 gym, .02 niece, .02 spa, .02 workout, .02 ymca, .02  |
 
+## Twitter + Instagram data to predict foursquare venue type check-ins
+
+| Venue    | Accuracy % | Precision % | Recall % | True Neg. Rate % | Relevant words |
+| ------------- |:-------------|:-----|:-----|:-----|----------|
+| Church   | 77.4 | 79.6 | 60.1 | 89.3| (church, .09) (st, .02) (vinyl, .02) (buena, .02) (church, .07) (pastor, .02) (service, .02) (3d, .02) (buena, .02) (burn, .02) (choosing, .02) (church, .09) (class, .02) (forecast, .02) (idol, .02) (mile, .02) (wi, .03)|
+| Wine Bar   | 72.0 | 33.5 | 31.0 | 84.0| (honda, .02) (kitchen, .02) (oops, .02) (rack, .02) (username, .02) (weekendrt, .02) (york, .02) (mcdonald, .02) (york, .02) (4rt, .02) (cocktail, .02) (york, .02) |
+| Gym   | 68.3 | 61.5 | 59.0 | 74.8| (center, .02) (fitness, .04) (gym, .02) (iced, .02) (selection, .02) (shit, .02) (center, .02) (fitness, .03) (gym, .02) (fitness, .03) (gym, .03) (pic, .02) (wine, .02) (ymca, .02) |
+| Gym / Fitness Center  | 71.5 | 59.7 | 54.7 | 80.2| (calorie, .02) (fitness, .03) (gym, .05) (niece, .02) (salon, .02) (spa, .02) (worki, .02) (ymca, .03) (fitness, .04) (fuel, .02) (gym, .02) (niece, .02) (fitness, .03) (gym, .02) (gymi, .02) (niece, .03) (spa, .02) (weird, .02) (workout, .02) (ymca, .02) |
+
+Without exploring too much in detail, there seems like there is a general tendency for the classifier to get better when adding instagram information.
+
+## Oversampling the minority class:
+Note: twitter only / insta+twitter
+
 ### No oversampling
 
 | Venue | Accuracy % | Precision % | Recall % | True Neg. Rate % | 
@@ -149,64 +163,47 @@ Best classifier: Adaboost
 ### Oversampling minority class 45%
 
 | Venue | Accuracy | Precision | Recall  | True Neg. Rate |
-| ------------- |:-------------|:-----|:-----|:-----| 
-| City | 0.65 | 0.47| 0.39| 0.78 |
-| Automotive Shop | 0.68 | 0.44| 0.39| 0.80 |
-| Concert Hall | 0.69 | 0.38| 0.28| 0.83 |
-| Cocktail Bar | 0.70 | 0.56| 0.47| 0.82 |
-| Gastropub | 0.68 | 0.49| 0.39| 0.81 |
-| Museum | 0.68 | 0.41| 0.30| 0.82 |
-| Wine Bar | 0.70 | 0.40| 0.30| 0.84 |
-| Spiritual Center | 0.72 | 0.63| 0.55| 0.82 |
-| Lounge | 0.68 | 0.55| 0.52| 0.77 |
-| Performing Arts Venue | 0.65 | 0.50| 0.40| 0.79 |
-| Residential Building (Apartment / Condo) | 0.71 | 0.40| 0.32| 0.84 |
-| Dessert Shop | 0.64 | 0.40| 0.33| 0.78 |
-| Beach | 0.67 | 0.31| 0.23| 0.82 |
-| Brewery | 0.71 | 0.54| 0.41| 0.84 |
-| Home (private) | 0.64 | 0.51| 0.45| 0.75 |
-| Gym | 0.67 | 0.54| 0.46| 0.78 |
-| Furniture / Home Store | 0.71 | 0.42| 0.31| 0.85 |
-| Supermarket | 0.72 | 0.59| 0.57| 0.79 |
-| Train Station | 0.76 | 0.56| 0.47| 0.86 |
-| Miscellaneous Shop | 0.67 | 0.54| 0.46| 0.78 |
-| Japanese Restaurant | 0.68 | 0.51| 0.45| 0.80 |
-| Deli / Bodega | 0.74 | 0.52| 0.46| 0.84 |
-| Sushi Restaurant | 0.67 | 0.54| 0.48| 0.78 |
-| Other Great Outdoors | 0.61 | 0.46| 0.41| 0.73 |
-| Drugstore / Pharmacy | 0.78 | 0.63| 0.51| 0.89 |
-| School | 0.70 | 0.51| 0.40| 0.83 |
-| Gas Station / Garage | 0.76 | 0.61| 0.49| 0.87 |
-| Plaza | 0.73 | 0.43| 0.30| 0.87 |
-| New American Restaurant | 0.70 | 0.40| 0.32| 0.83 |
-| Nightclub | 0.72 | 0.59| 0.52| 0.83 |
-| Beer Garden | 0.69 | 0.33| 0.30| 0.81 |
-| Electronics Store | 0.72 | 0.47| 0.41| 0.84 |
-| Ice Cream Shop | 0.64 | 0.43| 0.33| 0.79 |
-| Sports Bar | 0.67 | 0.54| 0.53| 0.75 |
-| Neighborhood | 0.61 | 0.46| 0.36| 0.76 |
-| Doctor's Office | 0.71 | 0.42| 0.29| 0.86 |
-| Resort | 0.77 | 0.60| 0.51| 0.87 |
-| Taco Place | 0.71 | 0.54| 0.50| 0.81 |
-| Church | 0.78 | 0.66| 0.58| 0.87 |
-| Salon / Barbershop | 0.64 | 0.49| 0.44| 0.76 |
-
-
-## Twitter + Instagram data to predict foursquare venue type check-ins
-
-| Venue    | Accuracy % | Precision % | Recall % | True Neg. Rate % | Relevant words |
-| ------------- |:-------------|:-----|:-----|:-----|----------|
-| Church   | 77.4 | 79.6 | 60.1 | 89.3| (church, .09) (st, .02) (vinyl, .02) (buena, .02) (church, .07) (pastor, .02) (service, .02) (3d, .02) (buena, .02) (burn, .02) (choosing, .02) (church, .09) (class, .02) (forecast, .02) (idol, .02) (mile, .02) (wi, .03)|
-| Wine Bar   | 72.0 | 33.5 | 31.0 | 84.0| (honda, .02) (kitchen, .02) (oops, .02) (rack, .02) (username, .02) (weekendrt, .02) (york, .02) (mcdonald, .02) (york, .02) (4rt, .02) (cocktail, .02) (york, .02) |
-| Gym   | 68.3 | 61.5 | 59.0 | 74.8| (center, .02) (fitness, .04) (gym, .02) (iced, .02) (selection, .02) (shit, .02) (center, .02) (fitness, .03) (gym, .02) (fitness, .03) (gym, .03) (pic, .02) (wine, .02) (ymca, .02) |
-| Gym / Fitness Center  | 71.5 | 59.7 | 54.7 | 80.2| (calorie, .02) (fitness, .03) (gym, .05) (niece, .02) (salon, .02) (spa, .02) (worki, .02) (ymca, .03) (fitness, .04) (fuel, .02) (gym, .02) (niece, .02) (fitness, .03) (gym, .02) (gymi, .02) (niece, .03) (spa, .02) (weird, .02) (workout, .02) (ymca, .02) |
-
-## Oversampling the minority class:
-### Using twitter data
-
-
-### Using twitter + instagram data
-
+| ------------- |:-------------|:-----|:-----|:-----|
+| City | 0.65 /  0.67 | 0.47 /  0.50 | 0.39 /  0.45 | 0.78 /  0.77 |
+| Automotive Shop | 0.68 /  0.69 | 0.44 /  0.46 | 0.39 /  0.37 | 0.80 /  0.82 |
+| Concert Hall | 0.69 /  0.67 | 0.38 /  0.34 | 0.28 /  0.23 | 0.83 /  0.83 |
+| Cocktail Bar | 0.70 /  0.68 | 0.56 /  0.52 | 0.47 /  0.44 | 0.82 /  0.80 |
+| Gastropub | 0.68 /  0.69 | 0.49 /  0.51 | 0.39 /  0.37 | 0.81 /  0.84 |
+| Museum | 0.68 /  0.69 | 0.41 /  0.44 | 0.30 /  0.29 | 0.82 /  0.85 |
+| Wine Bar | 0.70 /  0.73 | 0.40 /  0.48 | 0.30 /  0.35 | 0.84 /  0.87 |
+| Spiritual Center | 0.72 /  0.68 | 0.63 /  0.58 | 0.55 /  0.53 | 0.82 /  0.77 |
+| Lounge | 0.68 /  0.65 | 0.55 /  0.52 | 0.52 /  0.47 | 0.77 /  0.76 |
+| Performing Arts Venue | 0.65 /  0.63 | 0.50 /  0.46 | 0.40 /  0.37 | 0.79 /  0.77 |
+| Residential Building (Apartment / Condo) | 0.71 /  0.70 | 0.40 /  0.38 | 0.32 /  0.31 | 0.84 /  0.83 |
+| Dessert Shop | 0.64 /  0.63 | 0.40 /  0.40 | 0.33 /  0.37 | 0.78 /  0.75 |
+| Beach | 0.67 /  0.70 | 0.31 /  0.35 | 0.23 /  0.21 | 0.82 /  0.87 |
+| Brewery | 0.71 /  0.72 | 0.54 /  0.56 | 0.41 /  0.48 | 0.84 /  0.82 |
+| Home (private) | 0.64 /  0.65 | 0.51 /  0.54 | 0.45 /  0.45 | 0.75 /  0.78 |
+| Gym | 0.67 /  0.64 | 0.54 /  0.50 | 0.46 /  0.42 | 0.78 /  0.76 |
+| Furniture / Home Store | 0.71 /  0.69 | 0.42 /  0.37 | 0.31 /  0.31 | 0.85 /  0.82 |
+| Supermarket | 0.72 /  0.70 | 0.59 /  0.58 | 0.57 /  0.48 | 0.79 /  0.82 |
+| Train Station | 0.76 /  0.75 | 0.56 /  0.53 | 0.47 /  0.42 | 0.86 /  0.87 |
+| Miscellaneous Shop | 0.67 /  0.67 | 0.54 /  0.54 | 0.46 /  0.45 | 0.78 /  0.79 |
+| Japanese Restaurant | 0.68 /  0.65 | 0.51 /  0.48 | 0.45 /  0.39 | 0.80 /  0.78 |
+| Deli / Bodega | 0.74 /  0.73 | 0.52 /  0.50 | 0.46 /  0.40 | 0.84 /  0.85 |
+| Sushi Restaurant | 0.67 /  0.68 | 0.54 /  0.54 | 0.48 /  0.44 | 0.78 /  0.81 |
+| Other Great Outdoors | 0.61 /  0.61 | 0.46 /  0.46 | 0.41 /  0.40 | 0.73 /  0.72 |
+| Drugstore / Pharmacy | 0.78 /  0.78 | 0.63 /  0.64 | 0.51 /  0.49 | 0.89 /  0.89 |
+| School | 0.70 /  0.66 | 0.51 /  0.41 | 0.40 /  0.30 | 0.83 /  0.81 |
+| Gas Station / Garage | 0.76 /  0.77 | 0.61 /  0.63 | 0.49 /  0.48 | 0.87 /  0.88 |
+| Plaza | 0.73 /  0.70 | 0.43 /  0.36 | 0.30 /  0.28 | 0.87 /  0.84 |
+| New American Restaurant | 0.70 /  0.71 | 0.40 /  0.43 | 0.32 /  0.37 | 0.83 /  0.83 |
+| Nightclub | 0.72 /  0.71 | 0.59 /  0.57 | 0.52 /  0.51 | 0.83 /  0.81 |
+| Beer Garden | 0.69 /  0.69 | 0.33 /  0.34 | 0.30 /  0.26 | 0.81 /  0.83 |
+| Electronics Store | 0.72 /  0.72 | 0.47 /  0.46 | 0.41 /  0.39 | 0.84 /  0.84 |
+| Ice Cream Shop | 0.64 /  0.66 | 0.43 /  0.49 | 0.33 /  0.37 | 0.79 /  0.80 |
+| Sports Bar | 0.67 /  0.66 | 0.54 /  0.54 | 0.53 /  0.50 | 0.75 /  0.75 |
+| Neighborhood | 0.61 /  0.63 | 0.46 /  0.48 | 0.36 /  0.43 | 0.76 /  0.74 |
+| Doctor's Office | 0.71 /  0.72 | 0.42 /  0.45 | 0.29 /  0.30 | 0.86 /  0.87 |
+| Resort | 0.77 /  0.77 | 0.60 /  0.61 | 0.51 /  0.54 | 0.87 /  0.87 |
+| Taco Place | 0.71 /  0.72 | 0.54 /  0.55 | 0.50 /  0.43 | 0.81 /  0.84 |
+| Church | 0.78 /  0.77 | 0.66 /  0.66 | 0.58 /  0.55 | 0.87 /  0.87 |
+| Salon / Barbershop | 0.64 /  0.64 | 0.49 /  0.50 | 0.44 /  0.42 | 0.76 /  0.76 |
 
 
 # Progressive prediction:
