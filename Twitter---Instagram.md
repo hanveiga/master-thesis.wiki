@@ -330,3 +330,26 @@ Below is shown the novelty of the added tweets using cosine similarity:
 Using slighly modified jaccard distance
 ![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/1april_1_accuracy_gain_novelty.png)
 
+Some examples of sets of tweets which "improve the classifier most":
+0.11    
+'Love u forever momma lords #tplords @alextplords http://t.co/hjmzmh0Dof'    
+'Ready for a beautiful family day - first stop - church :) http://t.co/EO1atbVTlQ'      
+'Love you GOD! #potentialchurch @potentialchurch http://t.co/zylMDcxFRD'        
+'Photo: I?m watching What?s Your Number? ?Love her http://t.co/izli0HVeoR'         
+'#joelosteen #prayer #goodbye #letitgo #jcn http://t.co/4FyFO43mWj'   
+
+0.11     
+'#teamCatholic #justbecause #meanwhileatoctane #icecubephotoshoot #youheardme #perfecticecube http://t.co/j5M6BkO4MA', u'Sheesh.'     
+'Vespers (@ Our Lady Of Sorrows Catholic Church in Homewood, AL) http://t.co/2BwUwxr7sa'     
+'Saint Anthony (@ Cathedral of Saint Paul) http://t.co/fHY9BdskEv'    
+'@bwjerabek OMG did you just call me lame?'    
+
+0.12    
+u'@El_Chorizo what will you be doing while listening to #techradio'    
+"I'm at Starbucks in Bartlesville, OK https://t.co/7N2oNaRNDD"     
+"Our big participation in Instagtam's #wwwim8 from Bartlesville, OK.  In the pic are @celestetownsend? http://t.co/AHGwd44CUX"     
+'How to discourage artists in the church (or at work for that matter)\n\nhttp://t.co/kddQ9XJ9KC'       
+'Wish you were here #monumentvalleygame http://t.co/wwOTdihoIJ'    
+
+Check ins are often preferred.
+
