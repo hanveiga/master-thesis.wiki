@@ -322,8 +322,11 @@ Looking at the points 1-4, our measure fulfills these.
 
 So plotting the curves of recall, precision (and others) we can see that there's something happening, although the accuracy stays the same. There's a trade-off between true negative rate and recall/precision, as it can be seen in the graphs.
 
+
+## Novelty
 Below is shown the novelty of the added tweets using cosine similarity:
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/31march_1_accuracy_gain_cosinedist.png)
 
-![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/31march_0_accuracy_gain.png)
-
+Using slighly modified jaccard distance
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/1april_1_accuracy_gain_novelty.png)
 
