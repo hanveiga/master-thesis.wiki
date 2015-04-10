@@ -376,4 +376,4 @@ Church:
 
 Beach:
 
-![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/wordcloud_beach_oversamp45_twitterinstagram.png
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/wordcloud_beach_oversamp45_twitterinstagram.png)
