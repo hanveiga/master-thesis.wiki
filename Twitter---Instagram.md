@@ -353,3 +353,11 @@ u'@El_Chorizo what will you be doing while listening to #techradio'
 
 Check ins are often preferred.
 
+Relevant features for the classifier:
+Twitter:   
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/wordcloud_church_oversamp0_twitter_appearstwice.png)
+
+Twitter + Instagram:    
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/wordcloud_church_oversamp0_twitterisnta_appearstwice.png)
