@@ -363,8 +363,17 @@ Check ins are often preferred.
 ##Relevant features for the classifier:
 ###Twitter:   
 
+church:
 ![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/wordcloud_church_oversamp0_twitter_appearstwice.png)
+
+beach:
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/wordcloud_beach_oversamp45_twitter.png)
 
 ###Twitter + Instagram:    
 
+Church:
 ![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/wordcloud_church_oversamp0_twitterisnta_appearstwice.png)
+
+Beach:
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/wordcloud_beach_oversamp45_twitterinstagram.png
