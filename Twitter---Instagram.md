@@ -33,6 +33,7 @@ Average performance across 40 venues:
 | --------- |:-------|----|------|
 | 69.7 / 69.5 | 50.7 / 50.2  | 42.2 / 41.3 | 81.3 / 81.5 |
 
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/0oversampling.png)
 
 | Venue | Accuracy | Precision | Recall  | True Neg. Rate |
 | ------------- |:-------------|:-----|:-----|:-----|
@@ -78,6 +79,8 @@ Average performance across 40 venues:
 | Salon / Barbershop | 0.66 /  0.63 | 0.54 /  0.49 | 0.47 /  0.49 | 0.76 /  0.71 |
 
 ### Oversampling minority class to have 35%
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/35oversampling.png)
 
 | Venue | Accuracy | Precision | Recall  | True Neg. Rate |
 | ------------- |:-------------|:-----|:-----|:-----|
@@ -125,6 +128,8 @@ Average performance across 40 venues:
 
 ### Oversampling minority class 40%
 
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/40oversampling.png)
+
 | Venue | Accuracy | Precision | Recall  | True Neg. Rate |
 | ------------- |:-------------|:-----|:-----|:-----|
 | City | 0.63 /  0.67 | 0.45 /  0.52 | 0.41 /  0.44 | 0.75 /  0.79 |
@@ -170,6 +175,8 @@ Average performance across 40 venues:
 
 
 ### Oversampling minority class 45%
+
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/45oversampling.png)
 
 | Venue | Accuracy | Precision | Recall  | True Neg. Rate |
 | ------------- |:-------------|:-----|:-----|:-----|
@@ -353,11 +360,11 @@ u'@El_Chorizo what will you be doing while listening to #techradio'
 
 Check ins are often preferred.
 
-Relevant features for the classifier:
-Twitter:   
+##Relevant features for the classifier:
+###Twitter:   
 
 ![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/wordcloud_church_oversamp0_twitter_appearstwice.png)
 
-Twitter + Instagram:    
+###Twitter + Instagram:    
 
 ![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/wordcloud_church_oversamp0_twitterisnta_appearstwice.png)
