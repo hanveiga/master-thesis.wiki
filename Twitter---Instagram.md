@@ -377,3 +377,7 @@ Church:
 Beach:
 
 ![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/wordcloud_beach_oversamp45_twitterinstagram.png)
+
+## With relevancy
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/15april_3_accuracy_gain_cos_avg.png)
+
