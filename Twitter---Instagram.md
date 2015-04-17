@@ -380,4 +380,6 @@ Beach:
 
 ## With relevancy
 ![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/15april_3_accuracy_gain_cos_avg.png)
-
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/15april_2_accuracy_gain_cos.png)
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/15april_1_accuracy_gain_cos.png)
+![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/15april_0_accuracy_gain_cos.png)
