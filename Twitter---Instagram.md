@@ -383,3 +383,10 @@ Beach:
 ![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/15april_2_accuracy_gain_cos.png)
 ![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/15april_1_accuracy_gain_cos.png)
 ![](https://dl.dropboxusercontent.com/u/7825087/thesis/new_results/15april_0_accuracy_gain_cos.png)
+
+
+## active choosing
+lambda = 0.9
+0.563106796117, 0, 1.0, 0.0, 0
+0.587378640777, 0.777777777778, 0.98275862069, 0.0777777777778, 0.141414141414
+
